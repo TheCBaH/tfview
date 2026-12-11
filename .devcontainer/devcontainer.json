@@ -13,7 +13,8 @@
             "upgradePackages": "false"
         },
         "ghcr.io/thecbah/ocaml-features/ocaml:1": {
-            "packages": "alcotest benchmark bigstringaf brr bytesrw cppo js_of_ocaml js_of_ocaml-compiler js_of_ocaml-ppx jsont melange melange-webapi memtrace ppx_expect"
+            "packages": "alcotest benchmark bigstringaf brr bytesrw cppo js_of_ocaml js_of_ocaml-compiler js_of_ocaml-ppx jsont melange melange-webapi memtrace ppx_expect",
+            "pin-packages": "stdune#3.24.2"
         },
         "./features/gh": {},
         "ghcr.io/devcontainers/features/sshd:1": {},
